@@ -15,20 +15,20 @@
     "available": true,
     "url": "https://www.prisma.fi/tuotteet/111238992/pokemon-tcg-collector-s-chest-2026-111238992"
   },
-  "Pokémon TCG SV9 Journey Together Booster": {
-    "available": true,
-    "url": "https://www.prisma.fi/tuotteet/111265170/pokemon-tcg-sv9-journey-together-booster-111265170"
-  },
   "Pokémon TCG ME02.5 Mini tin": {
     "available": true,
     "url": "https://www.prisma.fi/tuotteet/111239000/pokemon-tcg-me025-mini-tin-111239000"
+  },
+  "Pokémon TCG SV9 Journey Together Booster": {
+    "available": true,
+    "url": "https://www.prisma.fi/tuotteet/111265170/pokemon-tcg-sv9-journey-together-booster-111265170"
   },
   "Pokémon ME02 Phantasmal Flames Elite Trainer Box": {
     "available": false,
     "url": "https://www.prisma.fi/tuotteet/111211498/pokemon-me02-phantasmal-flames-elite-trainer-box-111211498"
   },
   "Pokémon Mega Charizard Ultra Premium Collection": {
-    "available": false,
+    "available": true,
     "url": "https://www.prisma.fi/tuotteet/111211502/pokemon-mega-charizard-ultra-premium-collection-111211502"
   },
   "Pokémon TCG ME02.5 Deluxe Pin Collection": {
@@ -83,29 +83,29 @@
     "available": true,
     "url": "https://www.prisma.fi/tuotteet/111354660/pokemon-tcg-me05-pitch-black-elite-trainer-box-111354660"
   },
-  "Pokémon TCG keräilykortit ME04 3-Pack Blister": {
-    "available": true,
-    "url": "https://www.prisma.fi/tuotteet/111268572/pokemon-tcg-kerailykortit-me04-3-pack-blister-111268572"
-  },
   "Pokémon ME06 Delta Reign Premium Checklane": {
     "available": true,
     "url": "https://www.prisma.fi/tuotteet/111433660/pokemon-me06-delta-reign-premium-checklane-111433660"
   },
-  "Pokémon BST Bundle 30th": {
-    "available": false,
-    "url": "https://www.prisma.fi/tuotteet/111388842/pokemon-bst-bundle-30th-111388842"
+  "Pokémon TCG keräilykortit ME04 3-Pack Blister": {
+    "available": true,
+    "url": "https://www.prisma.fi/tuotteet/111268572/pokemon-tcg-kerailykortit-me04-3-pack-blister-111268572"
   },
   "GB Eye 320ml Pokemon logo ja Pikachu muki": {
     "available": true,
     "url": "https://www.prisma.fi/tuotteet/100248530/gb-eye-320ml-pokemon-logo-ja-pikachu-muki-100248530"
   },
-  "Pokémon TCG keräilykortit ME03 Booster Bundle": {
-    "available": true,
-    "url": "https://www.prisma.fi/tuotteet/111268545/pokemon-tcg-kerailykortit-me03-booster-bundle-111268545"
+  "Pokémon BST Bundle 30th": {
+    "available": false,
+    "url": "https://www.prisma.fi/tuotteet/111388842/pokemon-bst-bundle-30th-111388842"
   },
   "Pokémon TCG keräilykortit ME04 Checklane": {
     "available": true,
     "url": "https://www.prisma.fi/tuotteet/111268567/pokemon-tcg-kerailykortit-me04-checklane-111268567"
+  },
+  "Pokémon TCG keräilykortit ME03 Booster Bundle": {
+    "available": true,
+    "url": "https://www.prisma.fi/tuotteet/111268545/pokemon-tcg-kerailykortit-me03-booster-bundle-111268545"
   },
   "Pokémon TCG keräilykortit ME04 Premium Checklane": {
     "available": true,
@@ -188,7 +188,7 @@
     "url": "https://www.prisma.fi/tuotteet/111426763/stor-muki-pokemon-starter-111426763"
   },
   "Pokémon TCG keräilykortit ME02.5 Ascended Heroes  Booster Bundle": {
-    "available": true,
+    "available": false,
     "url": "https://www.prisma.fi/tuotteet/111268553/pokemon-tcg-kerailykortit-me025-ascended-heroes-booster-bundle-111268553"
   },
   "Stor. muki Pokemon Various Characters": {
@@ -196,7 +196,7 @@
     "url": "https://www.prisma.fi/tuotteet/111109893/stor-muki-pokemon-various-characters-111109893"
   },
   "Pokemon EX Box Mega Latias keräilykortit": {
-    "available": true,
+    "available": false,
     "url": "https://www.prisma.fi/tuotteet/111226207/pokemon-ex-box-mega-latias-kerailykortit-111226207"
   },
   "Pokémon TCG  First Partner Collection Box Series  3": {
@@ -216,7 +216,7 @@
     "url": "https://www.prisma.fi/tuotteet/111189306/pokemon-booster-bundle-white-flare-kerailykortit-111189306"
   },
   "Pokemon Booster Bundle Black Bolt keräilykortit": {
-    "available": true,
+    "available": false,
     "url": "https://www.prisma.fi/tuotteet/111189305/pokemon-booster-bundle-black-bolt-kerailykortit-111189305"
   },
   "Pokemon Booster Bundle Shrouded Fable keräilykortit": {
@@ -232,7 +232,7 @@
     "url": "https://www.prisma.fi/tuotteet/111268549/pokemon-tcg-kerailykortit-me025-ascended-heroes-ex-box-erilaisia-111268549"
   },
   "Pokemon 9-pocket Binder -keräilykansio Mega Evolution keräilykortit": {
-    "available": true,
+    "available": false,
     "url": "https://www.prisma.fi/tuotteet/111226199/pokemon-9-pocket-binder-kerailykansio-mega-evolution-kerailykortit-111226199"
   },
   "Pokemon EX Tin -rasia Team Rocket keräilykortit": {
@@ -271,20 +271,20 @@
     "available": false,
     "url": "https://www.prisma.fi/tuotteet/110836334/pokemon-scarlet-violet-paradox-rift-kerailykortti-kerailykortit-110836334"
   },
-  "Pokemon Mini Tin Scarlet & Violet Prismatic Evolutions keräilykortit": {
-    "available": true,
-    "url": "https://www.prisma.fi/tuotteet/111092570/pokemon-mini-tin-scarlet-violet-prismatic-evolutions-kerailykortit-111092570"
-  },
   "Pokemon Scarlet & Violet Shrovded Fable Illustration Collection Kingambit keräilykortit": {
     "available": false,
     "url": "https://www.prisma.fi/tuotteet/110981316/pokemon-scarlet-violet-shrovded-fable-illustration-collection-kingambit-kerailykortit-110981316"
+  },
+  "Pokemon Mini Tin Scarlet & Violet Prismatic Evolutions keräilykortit": {
+    "available": false,
+    "url": "https://www.prisma.fi/tuotteet/111092570/pokemon-mini-tin-scarlet-violet-prismatic-evolutions-kerailykortit-111092570"
   },
   "Pokemon Scarlet & Violet 3 pack -paketti Journey Together keräilykortit": {
     "available": false,
     "url": "https://www.prisma.fi/tuotteet/111124406/pokemon-scarlet-violet-3-pack-paketti-journey-together-kerailykortit-111124406"
   },
   "Pokemon 4-pocket Binder -keräilykansio Scarlet&Violet keräilykortit": {
-    "available": true,
+    "available": false,
     "url": "https://www.prisma.fi/tuotteet/111226200/pokemon-4-pocket-binder-kerailykansio-scarletviolet-kerailykortit-111226200"
   },
   "Pokemon Scarlet & Violet -keräilykortit Journey Together keräilykortit": {
@@ -295,13 +295,13 @@
     "available": false,
     "url": "https://www.prisma.fi/tuotteet/111251919/pokemon-mega-evolution-phantasmal-flames-checklane-kerailykortti-111251919"
   },
-  "Pokemon Scarlet & Violet Checklane Destined Rivals keräilykortit": {
-    "available": false,
-    "url": "https://www.prisma.fi/tuotteet/111160310/pokemon-scarlet-violet-checklane-destined-rivals-kerailykortit-111160310"
-  },
   "Pokemon Scarlet & Violet Prismatic Evolutions Poster Collection Flareon, Vaporeon, Jolteon keräilykortit": {
     "available": false,
     "url": "https://www.prisma.fi/tuotteet/111076445/pokemon-scarlet-violet-prismatic-evolutions-poster-collection-flareon-vaporeon-jolteon-kerailykortit-111076445"
+  },
+  "Pokemon Scarlet & Violet Checklane Destined Rivals keräilykortit": {
+    "available": false,
+    "url": "https://www.prisma.fi/tuotteet/111160310/pokemon-scarlet-violet-checklane-destined-rivals-kerailykortit-111160310"
   },
   "Pokemon 9-pocket Binder -keräilykansio Surging Sparks keräilykortit": {
     "available": false,
@@ -312,7 +312,7 @@
     "url": "https://www.prisma.fi/tuotteet/110436626/pokemon-4-pocket-binder-kerailykansio-pikachu-kerailykortit-110436626"
   },
   "Pokemon Mega Evolution Phantasmal Flames 3 pack -paketti keräilykortti": {
-    "available": true,
+    "available": false,
     "url": "https://www.prisma.fi/tuotteet/111251920/pokemon-mega-evolution-phantasmal-flames-3-pack-paketti-kerailykortti-111251920"
   },
   "Pokemon Scarlet & Violet -keräilykortit Destined Rivals keräilykortit": {
